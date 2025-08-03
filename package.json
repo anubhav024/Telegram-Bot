@@ -1,0 +1,28 @@
+{
+  "name": "telegram-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomiclabs/hardhat-ethers": "^2.2.3",
+    "@nomiclabs/hardhat-etherscan": "^3.1.8",
+    "@nomiclabs/hardhat-waffle": "^2.0.6",
+    "@openzeppelin/contracts": "^5.3.0",
+    "chai": "^5.2.0",
+    "dotenv": "^17.2.0",
+    "ethereum-waffle": "^4.0.10",
+    "hardhat": "^2.25.0",
+    "hardhat-contract-sizer": "^2.10.0",
+    "hardhat-deploy": "^1.0.4",
+    "hardhat-gas-reporter": "^2.3.0",
+    "prettier": "^3.6.2",
+    "prettier-plugin-solidity": "^2.0.0",
+    "solhint": "^5.2.0",
+    "solidity-coverage": "^0.8.16"
+  },
+  "dependencies": {
+    "axios": "^1.10.0",
+    "ethers": "5",
+    "telegraf": "^4.16.3"
+  }
+}
